@@ -1,0 +1,23 @@
+# Provisional setup: the Bank Marketing notebook and original environment
+# were unavailable. Only XGBoost is explicitly identified in the project context.
+# Other packages below are proposed for the described notebook workflow;
+# reconcile them with actual imports before claiming reproducibility.
+# Versions are intentionally unpinned because none could be verified.
+
+# Proposed data handling and numerical computation
+numpy
+pandas
+
+# Proposed preprocessing, model selection, metrics, and permutation importance
+scikit-learn
+
+# Final model identified in the project summary
+xgboost
+
+# Proposed notebook plotting support; remove if unused
+matplotlib
+seaborn
+
+# Interactive notebook execution
+jupyterlab
+ipykernel

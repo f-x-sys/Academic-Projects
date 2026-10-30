@@ -1,0 +1,47 @@
+# Python caches and packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+/build/
+/dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local Python environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter and IPython temporary state
+.ipynb_checkpoints/
+.ipython/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and common serialized model artifacts
+*.log
+*.pkl
+*.pickle
+*.joblib
+*.ubj
+
+# Intentionally keep notebooks, CSV data, and report figures visible to Git.
+# Add specific generated-output paths here once the project layout is verified.
