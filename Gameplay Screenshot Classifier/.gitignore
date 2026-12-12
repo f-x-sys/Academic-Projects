@@ -1,0 +1,42 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.jupyter/
+.ipynb_checkpoints/
+.env
+.env.local
+
+# Local screenshot data and archives
+/data/raw/
+/data/screenshots/
+screenshots/
+/images/
+screenshots.zip
+selected_images.zip
+requirements.zip
+
+# Generated runs and temporary files
+reproduced/
+regenerated/
+/artifacts/
+*.part
+*.tmp
+
+# Private course and submission materials
+final-proposal.pdf
+instructions-rubrics.pdf
+*-Individual_Project_*
+Final Submission/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Keep source_splits.csv, experiment_summary.json, and selected_cnn.pt
+# trackable when they are placed alongside the public notebook.

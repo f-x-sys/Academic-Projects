@@ -1,0 +1,11 @@
+# Install locally with: python -m pip install -r requirements.txt
+# In Colab, use the provided PyTorch. For local CUDA, install the
+# PyTorch build for your system before installing these dependencies.
+torch>=2.6
+numpy
+pandas
+Pillow
+matplotlib
+scikit-learn
+ipython
+ipykernel
